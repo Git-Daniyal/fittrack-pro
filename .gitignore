@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+client/.env
+server/.env
+*.log
+server/uploads/
+!server/uploads/.gitkeep
+backups/
+!backups/.gitkeep
+coverage/
+.DS_Store
+Thumbs.db

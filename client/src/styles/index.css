@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #08100C;
+  color: #F4F7F5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  letter-spacing: -0.01em;
+}
+
+/* Custom Sleek Emerald Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #08120D;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B3526;
+  border-radius: 4px;
+  border: 1px solid rgba(46, 157, 99, 0.25);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2E9D63;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.5);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+@layer components {
+  .ft-card {
+    @apply bg-[#0E1B14]/90 backdrop-blur-md border border-[#20362A] rounded-[18px] shadow-sm transition-all;
+  }
+  .ft-card:hover {
+    border-color: rgba(52, 211, 153, 0.35);
+  }
+  .ft-card-elevated {
+    @apply bg-[#14261D]/95 backdrop-blur-md border border-[#284837] rounded-[18px] shadow-lg;
+  }
+  .ft-glass {
+    @apply bg-[#0D1812]/80 backdrop-blur-xl border border-[#233D2F]/80 shadow-[0_8px_32px_rgba(0,0,0,0.4)];
+  }
+  .ft-input {
+    @apply w-full min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#08120D] border border-[#233C2E] text-[#F4F7F5] placeholder-[#769181] focus:outline-none focus:border-[#34D399] focus:ring-2 focus:ring-[#34D399]/30 transition shadow-inner;
+  }
+  .ft-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#2E9D63] to-[#10B981] hover:from-[#34D399] hover:to-[#059669] text-white font-semibold shadow-[0_4px_16px_rgba(46,157,99,0.35)] hover:shadow-[0_6px_22px_rgba(52,211,153,0.5)] active:scale-[0.98] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .ft-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-[#13241B] hover:bg-[#1A3125] border border-[#264433] hover:border-[#34D399]/50 text-[#F4F7F5] font-medium shadow-sm transition-all disabled:opacity-50;
+  }
+  .ft-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-red-200 font-semibold transition active:scale-[0.98];
+  }
+  .ft-badge-emerald {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E9D63]/15 border border-[#34D399]/40 text-[#34D399] text-xs font-semibold backdrop-blur shadow-sm;
+  }
+  .ft-glow {
+    box-shadow: 0 0 25px rgba(46, 157, 99, 0.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}

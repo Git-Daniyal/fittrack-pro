@@ -1,0 +1,16 @@
+{
+  "name": "FitTrack Pro",
+  "short_name": "FitTrack",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1712",
+  "theme_color": "#2E9D63",
+  "description": "Offline-first 3D-animated fitness, Pakistani nutrition, and progress tracker.",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

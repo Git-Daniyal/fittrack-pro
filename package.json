@@ -1,0 +1,24 @@
+{
+  "name": "fittrack-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FitTrack Pro — Responsive, offline-first 3D-animated MERN fitness tracking platform",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "generate:models": "node scripts/maintenance/generate-3d-models.mjs",
+    "backup": "server\\node_modules\\.bin\\tsx.cmd scripts/backup/run-backup.ts",
+    "backup:restore-test": "server\\node_modules\\.bin\\tsx.cmd scripts/backup/restore-test.ts",
+    "test": "npm --prefix server test && npm --prefix client test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

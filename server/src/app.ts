@@ -103,10 +103,6 @@ export function createApp() {
   app.use('/api', syncRoutes);
   app.use('/api/admin', adminRoutes);
 
-  // Serve built client in production if present
-  const clientDist = path.resolve(__dirname, '../../../client/dist');
-  app.use(express.static(clientDist));
-
   app.use('/api/*', (_req, res) => {
     res.status(404).json({ error: 'API endpoint not found.' });
   });

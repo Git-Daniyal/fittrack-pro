@@ -39,19 +39,24 @@ export function sanitizeInput(req: Request, _res: Response, next: NextFunction):
   next();
 }
 
+
 export function validateObjectId(paramName = 'id') {
   return (req: Request, res: Response, next: NextFunction): void => {
-    const id = req.params[paramName];
-    if (!id || !mongoose.Types.ObjectId.isValid(id)) {
+    const rawId = req.params[paramName];
+    const id = Array.isArray(rawId) ? rawId[0] : rawId;
+
+    if (typeof id !== 'string' || !id.trim() || !mongoose.Types.ObjectId.isValid(id)) {
       res.status(400).json({
         error: `Invalid identifier format for "${paramName}".`,
         fieldErrors: { [paramName]: 'Invalid identifier format.' },
       });
       return;
     }
+
     next();
   };
 }
+
 
 export interface AuthenticatedRequest extends Request {
   user?: {

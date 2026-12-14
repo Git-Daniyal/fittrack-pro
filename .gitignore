@@ -7,7 +7,7 @@ server/.env
 *.log
 server/uploads/
 !server/uploads/.gitkeep
-backups/
+/backups/
 !backups/.gitkeep
 coverage/
 .DS_Store

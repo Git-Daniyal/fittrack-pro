@@ -10,7 +10,6 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
-    "baseUrl": ".",
     "typeRoots": ["./node_modules/@types"],
     "paths": {
       "@shared/*": ["../shared/*"],

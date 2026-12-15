@@ -173,7 +173,7 @@ export const NutritionPage: React.FC = () => {
               type="date"
               value={selectedDate}
               onChange={(e) => setSelectedDate(e.target.value)}
-              className="ft-input w-44"
+              className="ft-input w-full sm:w-44"
             />
           </div>
 
@@ -373,7 +373,7 @@ export const NutritionPage: React.FC = () => {
                 <Utensils className="w-3.5 h-3.5" />
                 Auto-Calculated: {selectedFood.name} ({quantityGrams}g)
               </div>
-              <div className="grid grid-cols-4 gap-2 text-center text-xs">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
                 <div>
                   <div className="font-bold text-base text-[#34D399]">{previewNutrients.calories}</div>
                   <div className="text-[#9BB3A4]">kcal</div>

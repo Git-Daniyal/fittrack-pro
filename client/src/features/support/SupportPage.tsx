@@ -99,7 +99,7 @@ export const SupportPage: React.FC = () => {
             <div className="space-y-2.5">
               {tickets.map((t) => (
                 <div key={t._id} className="p-3.5 rounded-xl bg-[#0D1712] border border-[#233B2E] space-y-1.5 text-xs">
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-bold">{t.subject}</span>
                     <span className="px-2 py-0.5 rounded bg-[#1A2C22] text-[#34D399] capitalize">
                       {t.status}

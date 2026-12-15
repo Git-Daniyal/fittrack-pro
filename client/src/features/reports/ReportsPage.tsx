@@ -146,7 +146,7 @@ export const ReportsPage: React.FC = () => {
     <DashboardShell title="Reports & Exports (PDF / CSV)">
       <div className="space-y-5">
         <div className="ft-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
             <span>Range:</span>
             {[7, 14, 30].map((d) => (
               <button
@@ -169,7 +169,7 @@ export const ReportsPage: React.FC = () => {
             )}
           </div>
 
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <button type="button" onClick={exportCsv} className="ft-btn-secondary text-xs">
               <Download className="w-4 h-4 text-[#34D399]" /> Export CSV
             </button>

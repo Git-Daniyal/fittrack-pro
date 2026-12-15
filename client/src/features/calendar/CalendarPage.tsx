@@ -85,7 +85,7 @@ export const CalendarPage: React.FC = () => {
   return (
     <DashboardShell title="Fitness Calendar & Reminders">
       <div className="space-y-5 max-w-4xl">
-        <div className="ft-card p-4 flex items-center justify-between gap-3">
+        <div className="ft-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="text-xs text-[#9BB3A4] flex items-center gap-2">
             <CalIcon className="w-4 h-4 text-[#34D399]" />
             Schedule workouts, weigh-ins, meals &amp; reminders—works completely offline.

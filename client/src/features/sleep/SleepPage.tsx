@@ -114,7 +114,7 @@ export const SleepPage: React.FC = () => {
           {logs.map((l) => (
             <div
               key={l._id}
-              className="ft-card p-4 flex items-center justify-between gap-3 text-xs"
+              className="ft-card p-4 flex flex-wrap items-center justify-between gap-3 text-xs"
             >
               <div>
                 <div className="font-bold text-sm">
@@ -176,7 +176,7 @@ export const SleepPage: React.FC = () => {
           </div>
           <div>
             <label className="block text-xs text-[#9BB3A4] mb-1">Self-Rated Quality (1–5)</label>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
               {[1, 2, 3, 4, 5].map((q) => (
                 <button
                   key={q}

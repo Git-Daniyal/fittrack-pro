@@ -171,7 +171,7 @@ export const LandingPage: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen text-[#F4F7F5]">
+    <div className="relative min-h-screen overflow-x-clip text-[#F4F7F5]">
       {/* Full-Page Scroll-Reactive 3D Background */}
       <Ambient3DBackground density={115} />
 
@@ -404,7 +404,7 @@ export const LandingPage: React.FC = () => {
                 { icon: FileBarChart, title: 'PDF & CSV Reports', desc: 'Download workout, nutrition, and progress summaries online or offline.' },
                 { icon: WifiOff, title: 'Offline-First Sync', desc: 'Log workouts, meals, goals, water & sleep offline; auto-syncs safely later.' },
               ].map((f, idx) => (
-                <Tilt3DCard key={idx} intensity={9} className="ft-card p-5 space-y-2.5 hover:border-[#2E9D63]/60">
+                <Tilt3DCard key={idx} intensity={9} className="ft-card p-5 space-y-2.5 hover:border-[#2E9D63]/60 min-w-0">
                   <div className="w-10 h-10 rounded-xl bg-[#1A2C22] border border-[#233B2E] flex items-center justify-center">
                     <f.icon className="w-5 h-5 text-[#34D399]" />
                   </div>
@@ -533,7 +533,7 @@ export const LandingPage: React.FC = () => {
               </div>
               <div className="lg:col-span-7 grid sm:grid-cols-12 gap-4 items-center p-5 rounded-2xl bg-[#0D1712]/90 border border-[#233B2E]">
                 <div className="sm:col-span-7 space-y-4">
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-sm font-semibold">{demoFood.name}</span>
                     <span className="text-xs text-[#34D399]">Base: {demoFood.basePer100g.calories} kcal / 100g</span>
                   </div>
@@ -553,7 +553,7 @@ export const LandingPage: React.FC = () => {
                       className="w-full accent-[#2E9D63]"
                     />
                   </div>
-                  <div className="grid grid-cols-4 gap-2 text-center">
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
                     <div className="p-2.5 rounded-xl bg-[#14231B] border border-[#233B2E]">
                       <div className="text-base font-bold text-[#34D399]">{calculated.calories}</div>
                       <div className="text-[11px] text-[#9BB3A4]">kcal</div>
@@ -648,7 +648,7 @@ export const LandingPage: React.FC = () => {
                 { step: '04', title: 'Review Insights', desc: 'Analyze trends, BMI screening & deterministic AI Coach feedback.' },
                 { step: '05', title: 'Improve Safely', desc: 'Export PDF/CSV reports and adjust sustainably over time.' },
               ].map((item) => (
-                <Tilt3DCard key={item.step} intensity={9} className="ft-card p-5 space-y-2">
+                <Tilt3DCard key={item.step} intensity={9} className="ft-card p-5 space-y-2 min-w-0">
                   <span className="text-xs font-bold text-[#34D399]">STEP {item.step}</span>
                   <h3 className="font-bold text-base">{item.title}</h3>
                   <p className="text-xs text-[#9BB3A4]">{item.desc}</p>

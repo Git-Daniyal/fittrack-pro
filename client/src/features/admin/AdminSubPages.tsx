@@ -212,7 +212,7 @@ export const AdminChallengesPage: React.FC = () => {
   return (
     <DashboardShell title="Challenges (No Social Feed)" isAdmin>
       <div className="space-y-4">
-        <div className="ft-card p-4 flex items-center justify-between">
+        <div className="ft-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <p className="text-xs text-[#9BB3A4] flex items-center gap-2">
             <Trophy className="w-4 h-4 text-[#34D399]" /> Manage private goal challenges without social rankings.
           </p>
@@ -648,7 +648,7 @@ export const AdminSystemHealthPage: React.FC = () => {
           <h2 className="text-sm font-bold">Security &amp; Admin Audit Log (No Passwords/Tokens)</h2>
           <div className="max-h-72 overflow-y-auto space-y-1.5">
             {(health?.audits || []).map((a: any) => (
-              <div key={a._id} className="p-2.5 rounded-lg bg-[#0D1712] border border-[#233B2E] flex justify-between gap-2 text-xs">
+              <div key={a._id} className="p-2.5 rounded-lg bg-[#0D1712] border border-[#233B2E] flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-2 text-xs">
                 <div>
                   <span className="text-[#34D399] font-semibold">{a.action}</span> → {a.target}
                 </div>

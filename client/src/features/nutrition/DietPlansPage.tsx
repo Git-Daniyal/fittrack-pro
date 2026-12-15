@@ -120,7 +120,7 @@ export const DietPlansPage: React.FC = () => {
           <div className="grid lg:grid-cols-2 gap-4">
             {templates.map((tpl) => (
               <div key={tpl._id} className="ft-card p-5 space-y-3">
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
                   <div>
                     <h3 className="font-bold text-base">{tpl.title}</h3>
                     <p className="text-xs text-[#9BB3A4]">{tpl.goal}</p>

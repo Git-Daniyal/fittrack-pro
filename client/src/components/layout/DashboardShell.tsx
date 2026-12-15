@@ -136,7 +136,7 @@ export const DashboardShell: React.FC<{
     }`;
 
   return (
-    <div className="min-h-screen bg-[#0D1712] text-[#F4F7F5] flex">
+    <div className="min-h-screen overflow-x-clip bg-[#0D1712] text-[#F4F7F5] flex">
       {/* Desktop Left Sidebar */}
       <aside className="hidden lg:flex w-64 shrink-0 flex-col bg-[#111E17] border-r border-[#233B2E] h-screen sticky top-0">
         <div className="p-4 border-b border-[#233B2E] flex items-center justify-between">
@@ -178,7 +178,7 @@ export const DashboardShell: React.FC<{
       {/* Main Column */}
       <div className="flex-1 flex flex-col min-w-0 pb-20 lg:pb-0">
         {/* Topbar */}
-        <header className="sticky top-0 z-30 h-16 bg-[#0D1712]/90 backdrop-blur border-b border-[#233B2E] px-4 sm:px-6 flex items-center justify-between gap-3">
+        <header className="sticky top-0 z-30 h-16 bg-[#0D1712]/90 backdrop-blur border-b border-[#233B2E] px-3.5 sm:px-6 flex items-center justify-between gap-2 sm:gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <h1 className="text-base sm:text-lg font-display font-bold truncate">{title}</h1>
           </div>
@@ -249,7 +249,7 @@ export const DashboardShell: React.FC<{
         </header>
 
         {/* Main Content Canvas */}
-        <main className="flex-1 p-4 sm:p-6 max-w-7xl w-full mx-auto">{children}</main>
+        <main className="flex-1 min-w-0 overflow-x-clip p-3.5 sm:p-6 max-w-7xl w-full mx-auto">{children}</main>
       </div>
 
       {/* Mobile Bottom Navigation */}

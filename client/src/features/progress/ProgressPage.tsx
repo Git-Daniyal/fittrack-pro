@@ -207,14 +207,14 @@ export const ProgressPage: React.FC = () => {
               type="date"
               value={fromDate}
               onChange={(e) => setFromDate(e.target.value)}
-              className="ft-input w-40"
+              className="ft-input w-full sm:w-40"
             />
             <span>To:</span>
             <input
               type="date"
               value={toDate}
               onChange={(e) => setToDate(e.target.value)}
-              className="ft-input w-40"
+              className="ft-input w-full sm:w-40"
             />
           </div>
           <button type="button" onClick={openAdd} className="ft-btn-primary">
@@ -243,7 +243,7 @@ export const ProgressPage: React.FC = () => {
               className="ft-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
             >
               <div className="space-y-1">
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="font-bold text-sm">{e.date}</span>
                   <span className="text-[#34D399] font-bold">{e.weightKg} kg</span>
                   {e.bmiEstimate && (

@@ -116,7 +116,7 @@ export const GoalsPage: React.FC = () => {
   return (
     <DashboardShell title="Goals & Pace Analyzer">
       <div className="space-y-5">
-        <div className="ft-card p-4 flex items-center justify-between gap-3">
+        <div className="ft-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <p className="text-xs text-[#9BB3A4]">
             Goal Analyzer evaluates baseline, target, deadline, and flags overly aggressive weekly rates.
           </p>

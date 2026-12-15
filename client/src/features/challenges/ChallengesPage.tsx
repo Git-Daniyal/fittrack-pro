@@ -62,7 +62,7 @@ export const ChallengesPage: React.FC = () => {
               const pct = Math.min(100, Math.round((ch.myProgress / ch.targetValue) * 100));
               return (
                 <div key={ch._id} className="ft-card p-5 space-y-3">
-                  <div className="flex items-start justify-between gap-2">
+                  <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
                       <h3 className="font-bold text-base flex items-center gap-2">
                         <Trophy className="w-4 h-4 text-[#34D399]" /> {ch.title}

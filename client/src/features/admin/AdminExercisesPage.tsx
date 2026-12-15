@@ -203,7 +203,7 @@ export const AdminExercisesPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2">
+              <div className="flex flex-wrap justify-end gap-2">
                 <button
                   type="button"
                   onClick={() => openEdit(ex)}
@@ -335,7 +335,7 @@ export const AdminExercisesPage: React.FC = () => {
           {/* Right Column: 3D Upload, Model Picker, Animation Clip Mapper & Live Preview */}
           <div className="lg:col-span-6 space-y-3">
             <div className="p-3.5 rounded-xl bg-[#0D1712] border border-[#2E9D63]/40 space-y-2.5">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-bold text-[#34D399] flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" /> 3D Model Swap &amp; Upload
                 </span>

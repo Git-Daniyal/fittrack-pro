@@ -342,7 +342,7 @@ export const FoodLibraryPage: React.FC = () => {
 
           <div>
             <p className="text-xs font-semibold text-[#34D399] mb-1.5">Proposed Values per 100g</p>
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
               <div>
                 <label className="block text-[10px] text-[#9BB3A4]">kcal</label>
                 <input

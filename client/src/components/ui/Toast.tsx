@@ -93,7 +93,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         {toasts.map((t) => (
           <div
             key={t.id}
-            className="pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl border bg-[#14231B]/95 backdrop-blur-md border-[#2E9D63]/40 text-[#F4F7F5] shadow-xl text-sm font-medium max-w-sm"
+            className="pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl border bg-[#14231B]/95 backdrop-blur-md border-[#2E9D63]/40 text-[#F4F7F5] shadow-xl text-sm font-medium w-full sm:max-w-sm"
           >
             <Info className="w-4 h-4 text-[#34D399] shrink-0" />
             <span>{t.text}</span>
@@ -104,7 +104,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       {/* Premium Success / Danger Alert Modal */}
       {modalAlert && (
         <div
-          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/75 backdrop-blur-sm p-4 animate-fadeIn"
+          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/75 backdrop-blur-sm p-3 sm:p-4 animate-fadeIn"
           role="alertdialog"
           aria-modal="true"
           aria-labelledby="ft-alert-modal-title"

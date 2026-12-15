@@ -74,7 +74,7 @@ export const WaterPage: React.FC = () => {
               type="date"
               value={selectedDate}
               onChange={(e) => setSelectedDate(e.target.value)}
-              className="ft-input w-44"
+              className="ft-input w-full sm:w-44"
             />
           </div>
 
@@ -93,14 +93,14 @@ export const WaterPage: React.FC = () => {
                 <Droplets className="w-4 h-4 text-[#34D399]" /> +{amt} ml
               </button>
             ))}
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
               <input
                 type="number"
                 min={25}
                 max={3000}
                 value={customMl}
                 onChange={(e) => setCustomMl(Number(e.target.value))}
-                className="ft-input w-28 text-xs"
+                className="ft-input w-24 sm:w-28 text-xs"
               />
               <button
                 type="button"

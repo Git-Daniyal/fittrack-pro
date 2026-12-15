@@ -112,7 +112,7 @@ export const LandingHero3D: React.FC = () => {
       <Canvas shadows dpr={[1, 2]} camera={{ position: [0, 0.35, 2.75], fov: 40 }}>
         <HeroSceneInner pointer={pointer} />
       </Canvas>
-      <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3 py-2 rounded-xl bg-[#0D1712]/80 border border-[#233B2E] backdrop-blur text-xs text-[#9BB3A4]">
+      <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-1.5 px-3 py-2 rounded-xl bg-[#0D1712]/80 border border-[#233B2E] backdrop-blur text-[11px] sm:text-xs text-[#9BB3A4]">
         <span>Anatomical 3D Athlete Rig • Move cursor for parallax</span>
         <span className="text-[#34D399] font-semibold">Ecorche 3D</span>
       </div>

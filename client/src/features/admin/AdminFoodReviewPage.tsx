@@ -47,7 +47,7 @@ export const AdminFoodReviewPage: React.FC = () => {
   return (
     <DashboardShell title="Custom Dish Approvals" isAdmin>
       <div className="space-y-4">
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           {['pending', 'approved', 'rejected', 'all'].map((st) => (
             <button
               key={st}
@@ -101,7 +101,7 @@ export const AdminFoodReviewPage: React.FC = () => {
                 </div>
 
                 {s.reviewStatus === 'pending' ? (
-                  <div className="flex gap-2 pt-1">
+                  <div className="flex flex-wrap gap-2 pt-1">
                     <button
                       type="button"
                       onClick={() => {

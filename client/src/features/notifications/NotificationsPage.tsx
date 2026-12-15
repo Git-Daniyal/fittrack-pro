@@ -35,7 +35,7 @@ export const NotificationsPage: React.FC = () => {
   return (
     <DashboardShell title="Notifications & Announcements">
       <div className="space-y-4 max-w-3xl">
-        <div className="flex justify-between items-center">
+        <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
           <p className="text-xs text-[#9BB3A4]">
             Food approval notices, admin announcements, and reminders
           </p>
@@ -59,7 +59,7 @@ export const NotificationsPage: React.FC = () => {
             {items.map((n) => (
               <div
                 key={n._id}
-                className={`ft-card p-4 flex items-start justify-between gap-3 ${
+                className={`ft-card p-4 flex flex-col sm:flex-row sm:items-start justify-between gap-3 ${
                   !n.readAt ? 'border-[#34D399]/60' : 'opacity-80'
                 }`}
               >

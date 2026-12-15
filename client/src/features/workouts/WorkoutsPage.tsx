@@ -245,7 +245,7 @@ export const WorkoutsPage: React.FC = () => {
                   </div>
                 )}
 
-                <div className="pt-2 border-t border-[#233B2E] flex items-center justify-end gap-2">
+                <div className="pt-2 border-t border-[#233B2E] flex flex-wrap items-center justify-end gap-2">
                   <button
                     type="button"
                     onClick={() => setDetailItem(w)}
@@ -506,7 +506,7 @@ export const WorkoutsPage: React.FC = () => {
               {(detailItem.exercises || []).map((ex: any, idx: number) => (
                 <div
                   key={idx}
-                  className="p-3 rounded-xl bg-[#0D1712] border border-[#233B2E] flex justify-between"
+                  className="p-3 rounded-xl bg-[#0D1712] border border-[#233B2E] flex flex-wrap justify-between gap-1.5"
                 >
                   <span className="font-medium">{ex.name}</span>
                   <span className="text-[#34D399]">

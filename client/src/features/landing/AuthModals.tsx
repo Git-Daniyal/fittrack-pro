@@ -163,7 +163,7 @@ export const AuthModals: React.FC<AuthModalsProps> = ({ mode, onClose, onSwitchM
               <span>{showDemos ? 'Hide' : 'Show'}</span>
             </button>
             {showDemos && (
-              <div className="mt-2.5 grid grid-cols-2 gap-2 text-xs">
+              <div className="mt-2.5 grid grid-cols-1 min-[380px]:grid-cols-2 gap-2 text-xs">
                 <button
                   type="button"
                   onClick={() => fillDemo('admin', 'admin123')}

@@ -164,7 +164,7 @@ export const AdminFoodsPage: React.FC = () => {
     <DashboardShell title="Food & Dishes Database (Admin)" isAdmin>
       <div className="space-y-5">
         <div className="ft-card p-4 flex flex-col md:flex-row gap-3 justify-between">
-          <div className="flex gap-2 flex-1">
+          <div className="flex flex-col sm:flex-row gap-2 flex-1">
             <div className="relative flex-1">
               <Search className="w-4 h-4 text-[#9BB3A4] absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
@@ -285,7 +285,7 @@ export const AdminFoodsPage: React.FC = () => {
             />
           </div>
 
-          <div className="grid grid-cols-5 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
             <div>
               <label className="block text-[10px] text-[#9BB3A4]">kcal/100g</label>
               <input type="number" value={calories} onChange={(e) => setCalories(Number(e.target.value))} className="ft-input text-xs" />
